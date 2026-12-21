@@ -34,9 +34,9 @@
       },
       "nanoFramework.Logging": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.57, 2.0.0-preview.57]",
-        "resolved": "2.0.0-preview.57",
-        "contentHash": "TvI2weUY6niRkbRtO1JisC/6RIqnBNR0LoowG8ywVOKtq7LapLMQ5xDiBq5FQ+nIhRoBUNwBtQvwl6sn1EtLxg=="
+        "requested": "[2.0.0-preview.59, 2.0.0-preview.59]",
+        "resolved": "2.0.0-preview.59",
+        "contentHash": "sNt8bjnRfopkyGMaccCZPytOQzj7H9C4bnMep3EqA3dUONU+CwOJVHx2cX7oV8oh0pmvZiijmcWma0sYWm2nkQ=="
       },
       "nanoFramework.System.Collections": {
         "type": "Direct",
@@ -46,9 +46,9 @@
       },
       "nanoFramework.System.Threading": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.24, 2.0.0-preview.24]",
-        "resolved": "2.0.0-preview.24",
-        "contentHash": "xKsoLlLJ8wOY9xuvb58+T0IHRcCd3xp+UEeeN0EQRyutVW17emqAnLpzRvxugMZivPBj8bzaYwP0kLR9hYAF0A=="
+        "requested": "[2.0.0-preview.26, 2.0.0-preview.26]",
+        "resolved": "2.0.0-preview.26",
+        "contentHash": "klhLkM0Lvp2ZsQ1v5qR/PQHDdWeCetPdNeW1wnkMRkYqdnq7x/B/lkNSKCkGizbXI3x7ROCcJVdC8IssgJD6+Q=="
       },
       "Nerdbank.GitVersioning": {
         "type": "Direct",
